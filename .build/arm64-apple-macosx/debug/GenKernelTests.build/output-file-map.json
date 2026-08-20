@@ -1,0 +1,26 @@
+{
+  "": {
+    "swift-dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/primary.swiftdeps"
+  },
+  "/Users/s3nik/Desktop/metal-v0-swift/Tests/GenKernelTests/KernelEngineTests.swift": {
+    "dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/KernelEngineTests.d",
+    "object": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/KernelEngineTests.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/KernelEngineTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/KernelEngineTests.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/KernelEngineTests.dia"
+  },
+  "/Users/s3nik/Desktop/metal-v0-swift/Tests/GenKernelTests/ScreenSpecTests.swift": {
+    "dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/ScreenSpecTests.d",
+    "object": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/ScreenSpecTests.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/ScreenSpecTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/ScreenSpecTests.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/ScreenSpecTests.dia"
+  },
+  "/Users/s3nik/Desktop/metal-v0-swift/Tests/GenKernelTests/SwiftUIExporterTests.swift": {
+    "dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/SwiftUIExporterTests.d",
+    "object": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/SwiftUIExporterTests.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/SwiftUIExporterTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/SwiftUIExporterTests.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/SwiftUIExporterTests.dia"
+  }
+}

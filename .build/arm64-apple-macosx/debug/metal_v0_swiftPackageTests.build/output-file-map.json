@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal_v0_swiftPackageTests.build/primary.swiftdeps"
+  },
+  "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal-v0-swiftPackageTests.derived/runner.swift": {
+    "dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal_v0_swiftPackageTests.build/runner.d",
+    "object": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal_v0_swiftPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal_v0_swiftPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal_v0_swiftPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal_v0_swiftPackageTests.build/runner.dia"
+  }
+}

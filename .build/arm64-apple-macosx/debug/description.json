@@ -1,0 +1,1172 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal-v0-swiftPackageTests.xctest/Contents/MacOS/metal-v0-swiftPackageTests",
+      "packagePath" : "/Users/s3nik/Desktop/metal-v0-swift",
+      "productName" : "metal-v0-swiftPackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.GenKernel-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/sources",
+      "importPath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/KernelCompiler.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/KernelSpec.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/MSLGenerator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/OffscreenRenderer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/ScreenGenerator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/ScreenSpec.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/SwiftUIExporter.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "GenKernel",
+      "moduleOutputPath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/Modules/GenKernel.swiftmodule",
+      "objects" : [
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/KernelCompiler.swift.o",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/KernelSpec.swift.o",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/MSLGenerator.swift.o",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/OffscreenRenderer.swift.o",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/ScreenGenerator.swift.o",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/ScreenSpec.swift.o",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/SwiftUIExporter.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/include/GenKernel-Swift.h",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "metal_v0_swift"
+      ],
+      "outputFileMapPath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/KernelCompiler.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/KernelSpec.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/MSLGenerator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/OffscreenRenderer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/ScreenGenerator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/ScreenSpec.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/SwiftUIExporter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/Modules/GenKernel.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/KernelCompiler.swift",
+        "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/KernelSpec.swift",
+        "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/MSLGenerator.swift",
+        "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/OffscreenRenderer.swift",
+        "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/ScreenGenerator.swift",
+        "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/ScreenSpec.swift",
+        "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/SwiftUIExporter.swift"
+      ],
+      "tempsPath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.GenKernelTests-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/sources",
+      "importPath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Tests/GenKernelTests/KernelEngineTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Tests/GenKernelTests/ScreenSpecTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Tests/GenKernelTests/SwiftUIExporterTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/Modules/GenKernel.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "GenKernelTests",
+      "moduleOutputPath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/Modules/GenKernelTests.swiftmodule",
+      "objects" : [
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/KernelEngineTests.swift.o",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/ScreenSpecTests.swift.o",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/SwiftUIExporterTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "metal_v0_swift"
+      ],
+      "outputFileMapPath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/KernelEngineTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/ScreenSpecTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/SwiftUIExporterTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/Modules/GenKernelTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/s3nik/Desktop/metal-v0-swift/Tests/GenKernelTests/KernelEngineTests.swift",
+        "/Users/s3nik/Desktop/metal-v0-swift/Tests/GenKernelTests/ScreenSpecTests.swift",
+        "/Users/s3nik/Desktop/metal-v0-swift/Tests/GenKernelTests/SwiftUIExporterTests.swift"
+      ],
+      "tempsPath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.MetalV0-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/sources",
+      "importPath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/AppModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ComponentsGalleryView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ControlsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ExportService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/GenerateView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/MetalPreview.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/MetalV0App.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/Renderer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ShaderComponents.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/SpecRenderer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/Modules/GenKernel.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "MetalV0",
+      "moduleOutputPath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/Modules/MetalV0.swiftmodule",
+      "objects" : [
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/AppModel.swift.o",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ComponentsGalleryView.swift.o",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ContentView.swift.o",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ControlsView.swift.o",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ExportService.swift.o",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/GenerateView.swift.o",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/MetalPreview.swift.o",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/MetalV0App.swift.o",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/Renderer.swift.o",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ShaderComponents.swift.o",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/SpecRenderer.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "MetalV0_main",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "metal_v0_swift"
+      ],
+      "outputFileMapPath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/AppModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ComponentsGalleryView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ControlsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ExportService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/GenerateView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/MetalPreview.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/MetalV0App.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/Renderer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ShaderComponents.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/SpecRenderer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/Modules/MetalV0.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/AppModel.swift",
+        "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ComponentsGalleryView.swift",
+        "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ContentView.swift",
+        "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ControlsView.swift",
+        "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ExportService.swift",
+        "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/GenerateView.swift",
+        "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/MetalPreview.swift",
+        "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/MetalV0App.swift",
+        "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/Renderer.swift",
+        "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ShaderComponents.swift",
+        "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/SpecRenderer.swift"
+      ],
+      "tempsPath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.metal-v0-swiftPackageTests-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal_v0_swiftPackageTests.build/sources",
+      "importPath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal-v0-swiftPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/Modules/GenKernelTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal_v0_swiftPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "metal_v0_swiftPackageTests",
+      "moduleOutputPath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/Modules/metal_v0_swiftPackageTests.swiftmodule",
+      "objects" : [
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal_v0_swiftPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal_v0_swiftPackageTests.build/include/metal-v0-swiftPackageTests-Swift.h",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "metal_v0_swift"
+      ],
+      "outputFileMapPath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal_v0_swiftPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal_v0_swiftPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/Modules/metal_v0_swiftPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal-v0-swiftPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal_v0_swiftPackageTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "GenKernel" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "GenKernel",
+      "-package-name",
+      "metal_v0_swift",
+      "-c",
+      "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/KernelCompiler.swift",
+      "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/KernelSpec.swift",
+      "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/MSLGenerator.swift",
+      "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/OffscreenRenderer.swift",
+      "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/ScreenGenerator.swift",
+      "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/ScreenSpec.swift",
+      "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/SwiftUIExporter.swift",
+      "-I",
+      "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/include/GenKernel-Swift.h",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "metal_v0_swift",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "GenKernelTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "GenKernelTests",
+      "-package-name",
+      "metal_v0_swift",
+      "-c",
+      "/Users/s3nik/Desktop/metal-v0-swift/Tests/GenKernelTests/KernelEngineTests.swift",
+      "/Users/s3nik/Desktop/metal-v0-swift/Tests/GenKernelTests/ScreenSpecTests.swift",
+      "/Users/s3nik/Desktop/metal-v0-swift/Tests/GenKernelTests/SwiftUIExporterTests.swift",
+      "-I",
+      "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "metal_v0_swift",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "MetalV0" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "MetalV0",
+      "-package-name",
+      "metal_v0_swift",
+      "-c",
+      "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/AppModel.swift",
+      "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ComponentsGalleryView.swift",
+      "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ContentView.swift",
+      "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ControlsView.swift",
+      "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ExportService.swift",
+      "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/GenerateView.swift",
+      "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/MetalPreview.swift",
+      "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/MetalV0App.swift",
+      "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/Renderer.swift",
+      "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ShaderComponents.swift",
+      "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/SpecRenderer.swift",
+      "-I",
+      "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "MetalV0_main",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "metal_v0_swift",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "metal_v0_swiftPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "metal_v0_swiftPackageTests",
+      "-package-name",
+      "metal_v0_swift",
+      "-c",
+      "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal-v0-swiftPackageTests.derived/runner.swift",
+      "-I",
+      "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal_v0_swiftPackageTests.build/include/metal-v0-swiftPackageTests-Swift.h",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "metal_v0_swift",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "GenKernel" : [
+
+    ],
+    "GenKernelTests" : [
+      "GenKernel"
+    ],
+    "MetalV0" : [
+      "GenKernel"
+    ],
+    "metal_v0_swiftPackageTests" : [
+      "GenKernelTests",
+      "GenKernel"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal-v0-swiftPackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal-v0-swiftPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/KernelCompiler.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/KernelSpec.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/MSLGenerator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/OffscreenRenderer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/ScreenGenerator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/ScreenSpec.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/GenKernel/SwiftUIExporter.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/sources"
+    },
+    "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Tests/GenKernelTests/KernelEngineTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Tests/GenKernelTests/ScreenSpecTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Tests/GenKernelTests/SwiftUIExporterTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/sources"
+    },
+    "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0-entitlement.plist"
+    },
+    "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/AppModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ComponentsGalleryView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ControlsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ExportService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/GenerateView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/MetalPreview.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/MetalV0App.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/Renderer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ShaderComponents.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/SpecRenderer.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/sources"
+    },
+    "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/KernelCompiler.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/KernelSpec.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/MSLGenerator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/OffscreenRenderer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/ScreenGenerator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/ScreenSpec.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/SwiftUIExporter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/AppModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ComponentsGalleryView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ControlsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ExportService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/GenerateView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/MetalPreview.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/MetalV0App.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/Renderer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ShaderComponents.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/SpecRenderer.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.product/Objects.LinkFileList"
+    },
+    "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal-v0-swiftPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/KernelCompiler.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/KernelSpec.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/MSLGenerator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/OffscreenRenderer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/ScreenGenerator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/ScreenSpec.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernel.build/SwiftUIExporter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/KernelEngineTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/ScreenSpecTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/GenKernelTests.build/SwiftUIExporterTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal_v0_swiftPackageTests.build/runner.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal-v0-swiftPackageTests.product/Objects.LinkFileList"
+    },
+    "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal_v0_swiftPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal-v0-swiftPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/metal_v0_swiftPackageTests.build/sources"
+    },
+    "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "": {
+    "swift-dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/primary.swiftdeps"
+  },
+  "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/AppModel.swift": {
+    "dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/AppModel.d",
+    "object": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/AppModel.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/AppModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/AppModel.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/AppModel.dia"
+  },
+  "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ComponentsGalleryView.swift": {
+    "dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ComponentsGalleryView.d",
+    "object": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ComponentsGalleryView.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ComponentsGalleryView~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ComponentsGalleryView.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ComponentsGalleryView.dia"
+  },
+  "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ContentView.swift": {
+    "dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ContentView.d",
+    "object": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ContentView.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ContentView.dia"
+  },
+  "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ControlsView.swift": {
+    "dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ControlsView.d",
+    "object": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ControlsView.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ControlsView~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ControlsView.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ControlsView.dia"
+  },
+  "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ExportService.swift": {
+    "dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ExportService.d",
+    "object": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ExportService.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ExportService~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ExportService.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ExportService.dia"
+  },
+  "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/GenerateView.swift": {
+    "dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/GenerateView.d",
+    "object": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/GenerateView.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/GenerateView~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/GenerateView.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/GenerateView.dia"
+  },
+  "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/MetalPreview.swift": {
+    "dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/MetalPreview.d",
+    "object": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/MetalPreview.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/MetalPreview~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/MetalPreview.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/MetalPreview.dia"
+  },
+  "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/MetalV0App.swift": {
+    "dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/MetalV0App.d",
+    "object": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/MetalV0App.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/MetalV0App~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/MetalV0App.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/MetalV0App.dia"
+  },
+  "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/Renderer.swift": {
+    "dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/Renderer.d",
+    "object": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/Renderer.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/Renderer~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/Renderer.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/Renderer.dia"
+  },
+  "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/ShaderComponents.swift": {
+    "dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ShaderComponents.d",
+    "object": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ShaderComponents.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ShaderComponents~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ShaderComponents.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/ShaderComponents.dia"
+  },
+  "/Users/s3nik/Desktop/metal-v0-swift/Sources/MetalV0/SpecRenderer.swift": {
+    "dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/SpecRenderer.d",
+    "object": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/SpecRenderer.swift.o",
+    "swiftmodule": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/SpecRenderer~partial.swiftmodule",
+    "swift-dependencies": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/SpecRenderer.swiftdeps",
+    "diagnostics": "/Users/s3nik/Desktop/metal-v0-swift/.build/arm64-apple-macosx/debug/MetalV0.build/SpecRenderer.dia"
+  }
+}
