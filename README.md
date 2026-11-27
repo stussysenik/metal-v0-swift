@@ -1,53 +1,26 @@
 # metal-v0-swift
 
-v0 generation kernel engine: a macOS SwiftUI app that **generates whole native
-screens from a prompt** — an AI-emittable spec rendered live by a SwiftUI
-interpreter over runtime-compiled Metal shaders, exportable as code you own
-(SwiftUI source + `.metal` + PNG).
+A macOS app that turns a prompt into SwiftUI source backed by compiled Metal shaders.
+
+**Reviewed 2026-11-27** · 2026-08-20 → 2026-08-20 · 1 commit
+
+- **What it is** — SwiftPM package with a pure generation kernel and a thin SwiftUI shell
+- **Focus** — Prompt-driven UI that produces disposable images instead of code you own
+- **Learning outcome** — Generate a whole screen, reseed variations with ⌘R, export SwiftUI, `.metal` and PNG
+- **Innovation** — A total interpreter over a closed recursive `ViewNode` tree renders live; the same tree drives exports gated on `swiftc -parse`
+- **Build** — one-day build, 1 commit
+
+## Screenshots / evidence
+
+No captured visual surface — shader frames come out of `swift test`, not the repo
 
 ## Run
 
 ```sh
-swift run MetalV0     # launches the app
-swift test            # GPU-renders every element kind + generated screen surface,
-                      # round-trips the spec model, swiftc-parses every export
+swift run MetalV0
+swift test
 ```
 
-## Architecture
+## Details
 
-The engine proves one loop, twice: **spec → validate → render → export**.
-
-- **`GenKernel`** (library) — data + pure logic, no UI.
-  - *Shaders:* `KernelSpec` is an immutable value describing one visual element
-    (kind, scale, speed, complexity, distortion, seed, palette).
-    `MSLGenerator` is a pure function `ElementKind → MSL source`;
-    `KernelCompiler` turns that source into a render pipeline;
-    `OffscreenRenderer` renders a spec to raw pixels (used by export and tests).
-  - *Screens:* `ScreenSpec` is an immutable, Codable screen — a closed
-    recursive `ViewNode` tree (stacks, text, buttons, cards, spacers, shader
-    surfaces embedding `KernelSpec`) plus `ScreenTokens` (palette roles, type
-    scale, spacing, radii). Nodes reference token roles, so re-theming is a
-    token swap, not a tree rewrite.
-  - *Generation:* `ScreenGenerating` is the LLM socket
-    (`prompt → ScreenSpec`, async). `RuleBasedScreenGenerator` is the
-    deterministic first implementation: keyword → template/texture/mood
-    routing, seeded by an FNV-1a hash of the prompt.
-  - *Export:* `SwiftUIExporter` walks the same `ViewNode` tree the interpreter
-    renders and emits self-contained SwiftUI source (embedded MSL + a small
-    runtime host view). Every export must pass `swiftc -parse`.
-- **`MetalV0`** (app) — thin SwiftUI shell, `UI = f(spec)` at both levels.
-  - *Generate:* prompt field → `SpecRenderer` (a total interpreter over
-    `ViewNode`) renders the generated screen live in a phone frame; ⌘R
-    reseeds a variation, ⌘E exports the screen artifact.
-  - *Components:* the shader-backed product components (hero surface, shader
-    card, glow button, shimmer skeleton row) in ordinary SwiftUI layouts.
-  - *Elements:* the original shader playground — sliders feed uniforms (no
-    recompile), ⌘R regenerates, ⌘E exports `.metal` + PNG.
-
-Element kinds in v0: plasma, waves, voronoi, nebula (domain-warped fbm),
-rings, aurora (hero backgrounds), shimmer (skeleton loading).
-Screen templates: hero, card grid, dashboard, player.
-
-Seeded generation is deterministic end to end (`SplitMix64`, FNV-1a prompt
-hashing), so any artifact — shader or whole screen — can be reproduced from
-its spec.
+Seven element kinds (plasma, waves, voronoi, nebula, rings, aurora, shimmer), four screen templates. SplitMix64 and FNV-1a seeding makes artifacts reproducible from a spec.
